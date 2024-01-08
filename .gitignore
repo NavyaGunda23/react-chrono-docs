@@ -77,11 +77,9 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variable files
-.env
 .env.development.local
 .env.test.local
 .env.production.local
-.env.local
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -157,3 +155,4 @@ sketch
 # End of https://www.toptal.com/developers/gitignore/api/react,node
 
 .vitepress
+config.bat
